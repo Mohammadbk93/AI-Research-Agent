@@ -29,58 +29,7 @@ It combines AI agents, vector search, and scientific paper ingestion to automate
 
 ---
 
-## 📂 Project Structure
-
-```bash
-Research_Agent_LangGraph/
-│
-├── app.py
-├── agent.py
-├── tools.py
-├── ingestion.py
-├── config.py
-├── requirements.txt
-└── files/
-```
-
----
-
-## ⚙️ Installation
-
-```bash
-git clone <repo-url>
-cd Research_Agent_LangGraph
-
-pip install -r requirements.txt
-```
-
-Create `.env` file:
-
-```env
-OPENAI_API_KEY=your_key
-PINECONE_API_KEY=your_key
-SERPAPI_KEY=your_key
-```
-
----
-
-## ▶️ Run
-
-### Ingest Papers
-
-```bash
-python ingestion.py
-```
-
-### Start App
-
-```bash
-streamlit run app.py
-```
-
----
-
-## 🧠 Workflow
+##  Workflow
 
 1. Fetch papers from ArXiv
 2. Download & chunk PDFs
@@ -89,11 +38,3 @@ streamlit run app.py
 5. Generate research reports
 
 ---
-
-## 🔗 References
-
-- https://www.langchain.com/langgraph
-- https://www.pinecone.io
-- https://streamlit.io
-- https://serpapi.com
-- https://info.arxiv.org/help/api/index.html
